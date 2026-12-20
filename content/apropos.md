@@ -1,10 +1,5 @@
 # À propos
 
-```{image} ./img/ma_photo.png
-:alt: Photo de profil
-:class: bg-primary mb-1
-:width: 200px
-:align: left
-```
-\
-Je suis étudiant(e) en bachelor en **[nom du programme]** à l'**UNIL**, avec un intérêt particulier pour **[domaine principal / spécialisation]**.
+Je m'appelle Alessandro Le Goff et je suis étudiant en Bachelor en géosciences et environnement à l’Université de Lausanne (UNIL).
+
+Je m’intéresse particulièrement à la géographie humaine et sociale, aux inégalités socio-spatiales et à l’aménagement du territoire.
