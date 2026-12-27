@@ -6,9 +6,9 @@
 
 ## 1. Contexte et objectifs
 
-La répartition des équipements sportifs et de loisirs constitue un enjeu d'aménagement du territoire, notamment en raison des différences entre les espaces urbains, périurbains et ruraux. Les territoires densément peuplés disposent potentiellement d'une offre plus importante, tandis que les équipements peuvent être davantage dispersés dans les espaces ruraux.
+La répartition des équipements sportifs et de loisirs constitue un enjeu d'aménagement du territoire, notamment en raison des différences entre les espaces urbains, périurbains et ruraux. En effet, les territoires densément peuplés disposent potentiellement d'une offre plus importante, tandis que les équipements peuvent être plus dispersés dans les espaces ruraux.
 
-Cette étude porte sur quatre districts du canton de Vaud : Lausanne, Ouest lausannois, Morges et Gros-de-Vaud. Ces territoires présentent des caractéristiques démographiques et spatiales contrastées.
+Cette étude porte sur quatre districts du canton de Vaud : Lausanne, Ouest lausannois, Morges et Gros-de-Vaud car ces territoires présentent des caractéristiques démographiques et spatiales contrastées.
 
 ### Question de recherche
 
@@ -35,7 +35,7 @@ Les données ont été téléchargées le 5 novembre 2026 et sont traitées dans
 
 L'incertitude de mesure concerne notamment les données OpenStreetMap. Parmi les 2 580 objets retenus, 2 199, soit 85,23 %, ne disposent pas d'informations renseignant leurs conditions d'accès. L'accessibilité effective des équipements ne peut donc pas toujours être garantie.
 
-La résolution des données STATPOP implique également une généralisation spatiale. La distance maximale entre le centre et un coin d'une cellule de 100 m atteint 70,71 m. Cette valeur représente une limite géométrique de la représentation par centroïde et non une erreur de position mesurée.
+La résolution des données STATPOP implique également une généralisation spatiale. La distance maximale entre le centre et un coin d'une cellule de 100 m atteint 70,71 m. Cette valeur représente une limite géométrique de la representation par centroïde et non une erreur de position mesurée.
 
 Les limites administratives swissBOUNDARIES3D présentent une précision géométrique annoncée de ± 0,5 m. En revanche, la précision positionnelle et l'exhaustivité des équipements OpenStreetMap ne peuvent pas être quantifiées précisément sans données de référence supplémentaires.
 
@@ -58,9 +58,7 @@ Les prétraitements Python sont automatisés dans le notebook maître, à partir
 
 Une régression linéaire multiple est réalisée après transformation logarithmique du nombre d'équipements selon la formule ln(1 + Y), afin de réduire l'asymétrie de sa distribution.
 
-Les observations sont séparées en blocs spatiaux de 5 km, comprenant 429 cellules d'entraînement et 119 cellules de test. Cette méthode permet de limiter la dépendance spatiale entre les observations utilisées pour entraîner et évaluer le modèle.
-
-Trois modèles sont comparés par validation croisée spatiale.
+Les observations sont séparées en blocs spatiaux de 5 km, comprenant 429 cellules d'entraînement et 119 cellules de test. Cette méthode permet de limiter la dépendance spatiale entre les observations utilisées pour entraîner et évaluer le modèle. Trois modèles sont comparés par validation croisée spatiale.
 
 ## 3. Résultats
 
@@ -114,11 +112,7 @@ Ces intervalles couvrent 96,64 % des observations de test. Leur largeur médiane
 
 *Figure 4 – Largeur des intervalles de prédiction à 95 %.*
 
-Les incertitudes les plus importantes se concentrent principalement autour de Lausanne. Le retour de l'échelle logarithmique à l'échelle initiale peut notamment produire des prédictions très élevées.
-
-La visualisation implique également une généralisation spatiale : une cellule de 1 km présente une distance maximale de 707,11 m entre son centre et ses coins. Le regroupement des valeurs en classes masque certaines différences, notamment pour les intervalles d'incertitude supérieurs à 100 équipements.
-
-Finalement, les résultats mettent en évidence des relations entre les caractéristiques territoriales et la répartition des équipements. Toutefois, ils ne permettent pas d'établir de causalité ni de mesurer directement l'accessibilité réelle en termes de temps de déplacement.
+Les incertitudes les plus importantes se concentrent principalement autour de Lausanne. Le retour de l'échelle logarithmique à l'échelle initiale peut notamment produire des prédictions très élevées. De plus, La visualisation implique une généralisation spatiale : une cellule de 1 km présente une distance maximale de 707,11 m entre son centre et ses coins. Le regroupement des valeurs en classes masque certaines différences, notamment pour les intervalles d'incertitude supérieurs à 100 équipements. Et Finalement, les résultats mettent en évidence des relations entre les caractéristiques territoriales et la répartition des équipements. Toutefois, ils ne permettent pas d'établir de causalité ni de mesurer directement l'accessibilité réelle en termes de temps de déplacement.
 
 ## 4. Données et métadonnées
 
