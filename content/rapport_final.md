@@ -37,6 +37,8 @@ L'incertitude de mesure concerne notamment les données OpenStreetMap. Parmi les
 
 La résolution des données STATPOP implique également une généralisation spatiale. La distance maximale entre le centre et un coin d'une cellule de 100 m atteint 70,71 m. Cette valeur représente une limite géométrique de la représentation par centroïde et non une erreur de position mesurée.
 
+Les limites administratives swissBOUNDARIES3D présentent une précision géométrique annoncée de ± 0,5 m. En revanche, la précision positionnelle et l'exhaustivité des équipements OpenStreetMap ne peuvent pas être quantifiées précisément sans données de référence supplémentaires.
+
 ### 2.2. Chaîne de prétraitements
 
 Les données ont été préparées à l'aide de QGIS et de Python. Les équipements sont sélectionnés selon leur catégorie, découpés à la zone d'étude, convertis en points représentatifs lorsque nécessaire, puis regroupés dans une couche unique.
@@ -96,7 +98,11 @@ Le modèle reproduit relativement bien la concentration des équipements autour 
 
 *Figure 3 – Répartition spatiale des résidus sur les cellules de test.*
 
-Les résultats vont dans le sens des hypothèses H2 et H3. L'hypothèse H1 est soutenue par les corrélations observées, mais l'effet propre de la densité de population reste difficile à isoler.
+Le coefficient associé à la distance aux communes urbaines est négatif (−0,041), tandis que celui associé à la densité du réseau local est positif (+0,106).
+
+Ces résultats vont dans le sens des hypothèses H2 et H3. Les coefficients sont toutefois exprimés sur l'échelle logarithmique et ne peuvent pas être directement interprétés comme des variations du nombre d'équipements.
+
+L'hypothèse H1 est soutenue par les corrélations observées, mais l'effet propre de la densité de population reste difficile à isoler en raison de sa forte corrélation avec la densité du réseau local.
 
 ### 3.3. Incertitudes et limites
 
