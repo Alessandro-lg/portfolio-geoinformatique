@@ -10,7 +10,7 @@
 
 ---
 
-## 2. Trois de ces cinq, avec leur preuve
+## 2. Quatre de ces cinq, avec leur preuve
 
 | Compétence | La preuve | Ce que j'ai décidé et pourquoi | Où retrouver la preuve |
 |---|---|---|---|
