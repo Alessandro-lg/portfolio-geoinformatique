@@ -4,6 +4,14 @@
 
 **Alessandro Le Goff – Géoinformatique II – Université de Lausanne, 2026**
 
+## Téléchargement du projet complet
+
+L'ensemble des géodonnées, du projet QGIS, des notebooks Python,
+des figures et des instructions de reproduction est disponible
+dans l'archive suivante :
+
+[Télécharger le projet complet (ZIP – 72,1 Mo)]([TON_LIEN_ONEDRIVE](https://unils-my.sharepoint.com/:u:/r/personal/alessandro_legoff_unil_ch/_layouts/15/onedrive.aspx?id=%2Fpersonal%2Falessandro%5Flegoff%5Funil%5Fch%2FDocuments%2FLeGoff%5FAlessandro%5Fprojet%2Ezip&parent=%2Fpersonal%2Falessandro%5Flegoff%5Funil%5Fch%2FDocuments&share=cQrYORZFInFbRrMlzn2gLbavEgUDgabhQEaIZxxkg3bjawxQVg))
+
 ## 1. Contexte et objectifs
 
 La répartition des équipements sportifs et de loisirs constitue un enjeu d'aménagement du territoire, notamment en raison des différences entre les espaces urbains, périurbains et ruraux. En effet, les territoires densément peuplés disposent potentiellement d'une offre plus importante, tandis que les équipements peuvent être plus dispersés dans les espaces ruraux.
