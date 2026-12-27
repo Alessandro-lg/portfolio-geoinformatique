@@ -10,7 +10,7 @@ L'ensemble des géodonnées, du projet QGIS, des notebooks Python,
 des figures et des instructions de reproduction est disponible
 dans l'archive suivante :
 
-[Télécharger le projet complet (ZIP – 72,1 Mo)]([TON_LIEN_ONEDRIVE](https://unils-my.sharepoint.com/:u:/r/personal/alessandro_legoff_unil_ch/_layouts/15/onedrive.aspx?id=%2Fpersonal%2Falessandro%5Flegoff%5Funil%5Fch%2FDocuments%2FLeGoff%5FAlessandro%5Fprojet%2Ezip&parent=%2Fpersonal%2Falessandro%5Flegoff%5Funil%5Fch%2FDocuments&share=cQrYORZFInFbRrMlzn2gLbavEgUDgabhQEaIZxxkg3bjawxQVg))
+[Télécharger le projet complet (ZIP – 72,1 Mo)](https://unils-my.sharepoint.com/:u:/r/personal/alessandro_legoff_unil_ch/_layouts/15/onedrive.aspx?id=%2Fpersonal%2Falessandro%5Flegoff%5Funil%5Fch%2FDocuments%2FLeGoff%5FAlessandro%5Fprojet%2Ezip&parent=%2Fpersonal%2Falessandro%5Flegoff%5Funil%5Fch%2FDocuments&share=cQrYORZFInFbRrMlzn2gLbavEgUDgabhQEaIZxxkg3bjawxQVg)
 
 ## 1. Contexte et objectifs
 
