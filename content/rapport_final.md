@@ -130,7 +130,7 @@ Le projet comprend le GeoPackage, le projet QGIS, le notebook maître documenté
 
 L'utilisation de formats standards, de chemins relatifs et d'une graine aléatoire fixe contribue à respecter les principes FAIR et à permettre la reproduction des analyses.
 
-Le notebook maître et le téléchargement du projet complet sont disponibles dans la rubrique Projet final du site.
+Le notebook maître est disponible dans la rubrique « Projet individuel » du site. L'archive contenant l'ensemble du projet est téléchargeable depuis le début du présent rapport.
 
 ## Annexe – Schéma de la chaîne de prétraitements
 
