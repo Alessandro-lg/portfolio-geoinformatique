@@ -132,6 +132,10 @@ L'utilisation de formats standards, de chemins relatifs et d'une graine aléatoi
 
 Le notebook maître est disponible dans la rubrique « Projet individuel » du site. L'archive contenant l'ensemble du projet est téléchargeable depuis le début du présent rapport.
 
+## Utilisation de l'intelligence artificielle
+
+J’ai utilisé ChatGPT comme outil d’assistance pour la rédaction, la reformulation de certains passages, ainsi que pour comprendre, corriger et structurer mon code Python.
+
 ## Annexe – Schéma de la chaîne de prétraitements
 
 ![Chaîne de prétraitements](schema_pretraitements_final.png)
